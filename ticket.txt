@@ -1,0 +1,4 @@
+Nombre Producto - Cantidad - Subtotal
+Mouse Logitech 2 15000.0
+
+TOTAL A PAGAR: $30000.0
